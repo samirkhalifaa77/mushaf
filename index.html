@@ -24,10 +24,10 @@ footer{text-align:center;color:#7b8b84;font-size:12.5px;margin-top:34px}
 </style></head><body>
 <div class="wrap">
   <div class="hero">
-    <div class="icon">☪</div>
+    <img class="icon" src="icon.png" alt="زاد المسلم" style="object-fit:cover">
     <h1>زاد المسلم</h1>
     <p class="lead">مصحف بخط واضح، وأذكار الصباح والمساء بصوت قارئ، ومواقيت الصلاة والقبلة، وتفسير وأحاديث — في تطبيق واحد.</p>
-    <a class="btn" href="https://github.com/samirkhalifaa77/mushaf/releases/latest/download/zad-almuslim.apk">⬇️ حمّل التطبيق<small>أندرويد · النسخة ٤.٠٧</small></a>
+    <a class="btn" href="https://github.com/samirkhalifaa77/mushaf/releases/latest/download/zad-almuslim.apk">⬇️ حمّل التطبيق<small>أندرويد · النسخة <span id="ver">٤.١٢</span></small></a>
   </div>
   <div class="shots"><img src="shot1.png" alt="شاشة التطبيق"><img src="shot2.png" alt="شاشة المواقيت"></div>
   <h2>خطوات التركيب</h2>
@@ -40,4 +40,14 @@ footer{text-align:center;color:#7b8b84;font-size:12.5px;margin-top:34px}
   <div class="note">التطبيق مجاني، وبدون إعلانات، وبيشتغل من غير إنترنت (ما عدا نزول تسجيل الأذكار أول مرة).</div>
   <footer>زاد المسلم</footer>
 </div>
+<script>
+fetch('https://api.github.com/repos/samirkhalifaa77/mushaf/releases/latest')
+ .then(function(r){return r.json()})
+ .then(function(d){
+   var t=String(d.tag_name||'').replace(/^v/,'');
+   var el=document.getElementById('ver');
+   if(el && t){ el.textContent='٤.'+(Number(t)>200?String(Number(t)-22000).padStart(2,'0'):t); }
+ })
+ .catch(function(){});
+</script>
 </body></html>
