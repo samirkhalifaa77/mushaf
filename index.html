@@ -51,7 +51,8 @@ fetch('https://api.github.com/repos/samirkhalifaa77/mushaf/releases/latest')
    var el=document.getElementById('ver');
    if(el && t){
      var n=Number(t);
-     el.textContent = n>220 ? ('٤.'+String(n-220).padStart(2,'0')) : t;
+     var ar=function(x){return String(x).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d];});};
+     el.textContent = n>220 ? ('٤.'+ar(String(n-220).padStart(2,'0'))) : ar(t);
    }
  })
  .catch(function(){});
