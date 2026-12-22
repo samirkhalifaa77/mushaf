@@ -1,12 +1,16 @@
 {
-  "versionCode": 22294,
-  "versionName": "4.74",
-  "tag": "v294",
+  "versionCode": 22295,
+  "versionName": "4.75",
+  "tag": "v295",
   "size": 116933036,
-  "sha256": "61b5a73c7876734a7a06e96f1694081cc28751e4a21013e2770e459e972f49d2",
-  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v294/zad-almuslim.apk",
-  "published": "2026-12-22T14:48:00+02:00",
+  "sha256": "d6ac70df18e0dafe3805bec82cc1026e3150c5be703284e898e09ea165dfd79b",
+  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v295/zad-almuslim.apk",
+  "published": "2026-12-22T15:01:00+02:00",
   "notes": [
+    {
+      "v": "4.75",
+      "t": "إصلاح عدّاد الأجهزة: هوية الجهاز بتتولد مرة واحدة، ولو التخزين مش شغال مفيش إحصائية بتتبعت."
+    },
     {
       "v": "4.74",
       "t": "إصلاح اهتزاز القبلة: على شاشة القبلة بس، مرة واحدة عند ±3 درجات، ومفيش اهتزاز لو مفيش مستشعر."
