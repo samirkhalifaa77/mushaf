@@ -1,9 +1,9 @@
 {
-  "versionCode": 22289,
-  "versionName": "4.69",
-  "tag": "v289",
+  "versionCode": 22290,
+  "versionName": "4.70",
+  "tag": "v290",
   "size": 116928940,
-  "sha256": "46e31bb22c396baa405bcf2391d2a79c7bcf085560814ccc4a1099b787c97d12",
-  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v289/zad-almuslim.apk",
-  "published": "2026-12-22T10:08:15+02:00"
+  "sha256": "fcdf91ce47206329331ca0da9baef42d4ce0ca69cb829aa6d9916db6ff376459",
+  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v290/zad-almuslim.apk",
+  "published": "2026-12-22T10:18:05+02:00"
 }
