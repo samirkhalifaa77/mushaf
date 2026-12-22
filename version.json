@@ -1,9 +1,23 @@
 {
-  "versionCode": 22292,
-  "versionName": "4.72",
-  "tag": "v292",
-  "size": 116928940,
-  "sha256": "283fb20a561af72652e8335cec4b455dd2267070570b0c24f6553052a1ab123c",
-  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v292/zad-almuslim.apk",
-  "published": "2026-12-22T10:34:45+02:00"
+  "versionCode": 22293,
+  "versionName": "4.73",
+  "tag": "v293",
+  "size": 116933036,
+  "sha256": "601318e3a5a421d674afd989ab1ee2d76c593d6ab21455c8dbeb4d364fc52d5e",
+  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v293/zad-almuslim.apk",
+  "published": "2026-12-22T14:41:10+02:00",
+  "notes": [
+    {
+      "v": "4.73",
+      "t": "خانة «رأيك أو اقتراحك» في الإعدادات (اسم اختياري + نجوم + نص)، زرار مشاركة التطبيق، كارت «ما الجديد»، وتذكير النسخة الاحتياطية بعد 30 يوم."
+    },
+    {
+      "v": "4.72",
+      "t": "زرار «آخر موضع قراءة» في أول فهرس السور."
+    },
+    {
+      "v": "4.71",
+      "t": "صفحة القراءة بقت تحسب شرائط النظام (شريط الحالة وشريط التنقل) فمفيش سطر بيتغطى."
+    }
+  ]
 }
