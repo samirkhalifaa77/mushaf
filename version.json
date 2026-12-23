@@ -1,12 +1,16 @@
 {
-  "versionCode": 22304,
-  "versionName": "4.84",
-  "tag": "v305",
+  "versionCode": 22305,
+  "versionName": "4.85",
+  "tag": "v306",
   "size": 116949420,
-  "sha256": "6fc6cbc03828a1f14365506dd4e3cfb23e2d52b570be1d9b8f4b08e653ad682b",
-  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v305/zad-almuslim.apk",
-  "published": "2026-12-23T17:14:00+02:00",
+  "sha256": "810862db999620f176c937de53cde646da6dce909d1b5d0df51c9c862708d99a",
+  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v306/zad-almuslim.apk",
+  "published": "2026-12-23T17:18:00+02:00",
   "notes": [
+    {
+      "v": "4.85",
+      "t": "الرئيسية: الكروت الخضراء فوق والكتب تحت. أيقونة الإشعار بقيت هلال أبيض. وتنزيل التحديث بقى أمتن (اسم ملف فيه رقم الإصدار، تحقق حجم وبصمة، إعادة محاولة، وفتح المتصفح كبديل)."
+    },
     {
       "v": "4.84",
       "t": "أوصاف كروت الرئيسية بقت سطر واحد من غير «...»، وكل الكروت بنفس الارتفاع."
