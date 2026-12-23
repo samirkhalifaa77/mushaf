@@ -1,12 +1,16 @@
 {
-  "versionCode": 22302,
-  "versionName": "4.82",
-  "tag": "v303",
+  "versionCode": 22303,
+  "versionName": "4.83",
+  "tag": "v304",
   "size": 116949420,
-  "sha256": "81f3a90ed7d9b11e6546318e4c90ac79b87f2bdd62ff247b0e34d0399cdc7666",
-  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v303/zad-almuslim.apk",
-  "published": "2026-12-23T16:57:00+02:00",
+  "sha256": "b1067252d35aaae28e79f52a3d0dfcda352d6e55c4e4eafece5f73fcf5a123bb",
+  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v304/zad-almuslim.apk",
+  "published": "2026-12-23T17:12:00+02:00",
   "notes": [
+    {
+      "v": "4.83",
+      "t": "أيقونة الإشعار المستمر بقت علامة كتاب مفتوح بيضاء، وخانات الرئيسية بقت مستطيلات خضراء زي كروت الراديو (صفّين في السطر) بنفس الوظائف والترتيب."
+    },
     {
       "v": "4.82",
       "t": "الإشعار المستمر: أيقونة الحالة بقت شعار التطبيق المونوكروم، والسطر الرئيسي أخضر والتاريخ الهجري ذهبي. وكمان تنظيم الرئيسية: اتشال صف الاختصارات وخمس خانات مكررة مع الشريط السفلي، فبقى لكل وظيفة مدخل واحد."
