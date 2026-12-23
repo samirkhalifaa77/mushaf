@@ -1,12 +1,16 @@
 {
-  "versionCode": 22309,
-  "versionName": "4.89",
-  "tag": "v311",
+  "versionCode": 22310,
+  "versionName": "4.90",
+  "tag": "v312",
   "size": 116949420,
-  "sha256": "d1a3aaa0298901263f47515cda879b5ae8db30323fae331cc069a46e397e1fc6",
-  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v311/zad-almuslim.apk",
-  "published": "2026-12-23T17:54:00+02:00",
+  "sha256": "55ed5d02d7cb3ec32e5c1e9b8e389816d6bcde4588fe6c2a94e3c8b06d316434",
+  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v312/zad-almuslim.apk",
+  "published": "2026-12-23T19:08:00+02:00",
   "notes": [
+    {
+      "v": "4.90",
+      "t": "مراجعة شاملة: كروت الرئيسية بقت جوه الشاشة على الموبايلات الصغيرة (360px)، وتوحيد شكل المفاتيح. مفيش تغيير في التصميم المعتمد ولا في أي نص."
+    },
     {
       "v": "4.89",
       "t": "صفحة القراءة جوه منطقة الأمان فوق وتحت — أول سطر وآخر سطر بيبانوا كاملين. والتقليب بقى كامل: لو السحب مكمّلش بترجع الصفحة لمكانها، والصفحة الجديدة بتبدأ من أولها."
