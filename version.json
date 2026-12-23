@@ -1,12 +1,16 @@
 {
-  "versionCode": 22300,
-  "versionName": "4.80",
-  "tag": "v300",
+  "versionCode": 22301,
+  "versionName": "4.81",
+  "tag": "v301",
   "size": 116949420,
-  "sha256": "a1ce50a7b2832a37d1aa6304f2a79384d72919d0cb5a3250fb7d36af34938258",
-  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v300/zad-almuslim.apk",
-  "published": "2026-12-23T16:07:00+02:00",
+  "sha256": "6ed4de8b86966345fa4a6b6d782ac6d689179b397fbc31ac7f93a498608765a3",
+  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v301/zad-almuslim.apk",
+  "published": "2026-12-23T16:48:00+02:00",
   "notes": [
+    {
+      "v": "4.81",
+      "t": "ترتيب الرئيسية: اتشال بوكس متابعة القراءة والختمة (البيانات محفوظة وزيها من خانة الختمة)، والترتيب بقى: المواقيت ← الاختصارات ← الراديو والقراء ← الكتب التسعة ← الخانات ← كارت الصدقة الجارية في الآخر."
+    },
     {
       "v": "4.80",
       "t": "شريط التنقل اللي تحت بقى أيقونات SVG مسطّحة زي باقي التطبيق بدل الإيموجي الملوّن، والتاب المفتوح لسه واضح باللون الأخضر والخلفية الفاتحة."
