@@ -1,12 +1,16 @@
 {
-  "versionCode": 22307,
-  "versionName": "4.87",
-  "tag": "v309",
+  "versionCode": 22308,
+  "versionName": "4.88",
+  "tag": "v310",
   "size": 116949420,
-  "sha256": "b84564f29ce40e9260bf0e5d85d9af412959c5466172919b1ffc54ebb8e2aa4a",
-  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v309/zad-almuslim.apk",
-  "published": "2026-12-23T17:37:00+02:00",
+  "sha256": "410559dd406ea40fb71b52a5095885da04fdc2eccd550de5c76f9d9dfe4d3d78",
+  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v310/zad-almuslim.apk",
+  "published": "2026-12-23T17:39:00+02:00",
   "notes": [
+    {
+      "v": "4.88",
+      "t": "رقم الإصدار في «عن التطبيق» بقى بيتقرا من الـAPK المثبت، والسطر تحت «الصلاة القادمة» بقى يعرض اسم المكان الحقيقي."
+    },
     {
       "v": "4.87",
       "t": "الإعدادات بقت ٧ مجموعات قصيرة بدل ٢٤ كارت، وصفحة القراءة بقت كاملة من غير قص لآخر سطر، وصفحة الصلاة اترتبت (تاريخ وهجري سطرين، مواقيت بصفوف والصلاة الجاية مميزة، وشيلنا السطر المكرر)."
