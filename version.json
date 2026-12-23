@@ -1,12 +1,16 @@
 {
-  "versionCode": 22308,
-  "versionName": "4.88",
-  "tag": "v310",
+  "versionCode": 22309,
+  "versionName": "4.89",
+  "tag": "v311",
   "size": 116949420,
-  "sha256": "410559dd406ea40fb71b52a5095885da04fdc2eccd550de5c76f9d9dfe4d3d78",
-  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v310/zad-almuslim.apk",
-  "published": "2026-12-23T17:39:00+02:00",
+  "sha256": "d1a3aaa0298901263f47515cda879b5ae8db30323fae331cc069a46e397e1fc6",
+  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v311/zad-almuslim.apk",
+  "published": "2026-12-23T17:54:00+02:00",
   "notes": [
+    {
+      "v": "4.89",
+      "t": "صفحة القراءة جوه منطقة الأمان فوق وتحت — أول سطر وآخر سطر بيبانوا كاملين. والتقليب بقى كامل: لو السحب مكمّلش بترجع الصفحة لمكانها، والصفحة الجديدة بتبدأ من أولها."
+    },
     {
       "v": "4.88",
       "t": "رقم الإصدار في «عن التطبيق» بقى بيتقرا من الـAPK المثبت، والسطر تحت «الصلاة القادمة» بقى يعرض اسم المكان الحقيقي."
