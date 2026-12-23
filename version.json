@@ -1,12 +1,16 @@
 {
-  "versionCode": 22299,
-  "versionName": "4.79",
-  "tag": "v299",
+  "versionCode": 22300,
+  "versionName": "4.80",
+  "tag": "v300",
   "size": 116949420,
-  "sha256": "53214211e8c916f2909a4fef336991ac8b2dfef58edd2a48b952f9428e90fefd",
-  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v299/zad-almuslim.apk",
-  "published": "2026-12-23T16:05:00+02:00",
+  "sha256": "a1ce50a7b2832a37d1aa6304f2a79384d72919d0cb5a3250fb7d36af34938258",
+  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v300/zad-almuslim.apk",
+  "published": "2026-12-23T16:07:00+02:00",
   "notes": [
+    {
+      "v": "4.80",
+      "t": "شريط التنقل اللي تحت بقى أيقونات SVG مسطّحة زي باقي التطبيق بدل الإيموجي الملوّن، والتاب المفتوح لسه واضح باللون الأخضر والخلفية الفاتحة."
+    },
     {
       "v": "4.79",
       "t": "توحيد أيقونات الرئيسية: ١٦ خانة + صف الاختصارات بقت أيقونات SVG مسطّحة بلون التطبيق الأخضر مع لمسة ذهبي بدل الإيموجي المخلوط — نفس الترتيب والمقاسات والنصوص."
