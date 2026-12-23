@@ -1,12 +1,16 @@
 {
-  "versionCode": 22303,
-  "versionName": "4.83",
-  "tag": "v304",
+  "versionCode": 22304,
+  "versionName": "4.84",
+  "tag": "v305",
   "size": 116949420,
-  "sha256": "b1067252d35aaae28e79f52a3d0dfcda352d6e55c4e4eafece5f73fcf5a123bb",
-  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v304/zad-almuslim.apk",
-  "published": "2026-12-23T17:12:00+02:00",
+  "sha256": "6fc6cbc03828a1f14365506dd4e3cfb23e2d52b570be1d9b8f4b08e653ad682b",
+  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v305/zad-almuslim.apk",
+  "published": "2026-12-23T17:14:00+02:00",
   "notes": [
+    {
+      "v": "4.84",
+      "t": "أوصاف كروت الرئيسية بقت سطر واحد من غير «...»، وكل الكروت بنفس الارتفاع."
+    },
     {
       "v": "4.83",
       "t": "أيقونة الإشعار المستمر بقت علامة كتاب مفتوح بيضاء، وخانات الرئيسية بقت مستطيلات خضراء زي كروت الراديو (صفّين في السطر) بنفس الوظائف والترتيب."
