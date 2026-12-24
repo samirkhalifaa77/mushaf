@@ -1,14 +1,14 @@
 {
-  "versionCode": 22311,
-  "versionName": "4.91",
-  "tag": "v313",
+  "versionCode": 22312,
+  "versionName": "4.92",
+  "tag": "v314",
   "size": 119857658,
-  "sha256": "07673140aca473224781eda2078c595ff69fdc484ab55f3cc6a7f3a1ee94d3e8",
-  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v313/zad-almuslim.apk",
-  "published": "2026-12-24T18:30:00+02:00",
+  "sha256": "a161ef53cac1d68b7165e7fd12f08c5fdb52ad5296c2f7369b9d97cc521f0f4b",
+  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v314/zad-almuslim.apk",
+  "published": "2026-12-24T18:33:00+02:00",
   "notes": [
     {
-      "v": "4.91",
+      "v": "4.92",
       "t": "أذان الشيخ سيد النقشبندي اتضاف في قائمة الأذان جوه التطبيق — بيشتغل من غير نت، وبيتختار كأذان أساسي زي باقي الأصوات."
     },
     {
