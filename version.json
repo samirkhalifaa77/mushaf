@@ -1,12 +1,16 @@
 {
-  "versionCode": 22310,
-  "versionName": "4.90",
-  "tag": "v312",
-  "size": 116949420,
-  "sha256": "55ed5d02d7cb3ec32e5c1e9b8e389816d6bcde4588fe6c2a94e3c8b06d316434",
-  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v312/zad-almuslim.apk",
-  "published": "2026-12-23T19:08:00+02:00",
+  "versionCode": 22311,
+  "versionName": "4.91",
+  "tag": "v313",
+  "size": 119857658,
+  "sha256": "07673140aca473224781eda2078c595ff69fdc484ab55f3cc6a7f3a1ee94d3e8",
+  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v313/zad-almuslim.apk",
+  "published": "2026-12-24T18:30:00+02:00",
   "notes": [
+    {
+      "v": "4.91",
+      "t": "أذان الشيخ سيد النقشبندي اتضاف في قائمة الأذان جوه التطبيق — بيشتغل من غير نت، وبيتختار كأذان أساسي زي باقي الأصوات."
+    },
     {
       "v": "4.90",
       "t": "مراجعة شاملة: كروت الرئيسية بقت جوه الشاشة على الموبايلات الصغيرة (360px)، وتوحيد شكل المفاتيح. مفيش تغيير في التصميم المعتمد ولا في أي نص."
