@@ -1,12 +1,16 @@
 {
- "versionCode": 22327,
- "versionName": "4.107",
- "tag": "v329",
+ "versionCode": 22328,
+ "versionName": "4.108",
+ "tag": "v330",
  "size": 119874042,
- "sha256": "8a1fcaa6dd12db18c16add7bdd2b0f7d8f31ad5507500e170ea36f8f5eefc119",
- "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v329/zad-almuslim.apk",
- "published": "2026-12-26T06:48:00+02:00",
+ "sha256": "2a367b88b2259d4d657316cdb5d7bf8041fb0d3bff9587bdc52c90fe7e58a87d",
+ "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v330/zad-almuslim.apk",
+ "published": "2026-12-26T06:52:00+02:00",
  "notes": [
+  {
+   "v": "4.108",
+   "t": "بعد التثبيت الشريط بيختفي خلاص (حالة التحديث بتتصفّر وملف التحديث بيتمسح)، والتنزيل بقى يكمّل من مكانه بدل ما يبدأ من الصفر."
+  },
   {
    "v": "4.107",
    "t": "إصلاح تنزيل التحديث: بيفحص المساحة قبل ما يبدأ، وبيكمّل لوحده لو النت قطع (٣ محاولات)، وبيقفل الاتصال العالق بعد ٤٥ ثانية، وبيقول سبب التوقف بالعربي."
