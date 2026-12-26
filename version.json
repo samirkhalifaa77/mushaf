@@ -1,12 +1,16 @@
 {
- "versionCode": 22325,
- "versionName": "4.105",
- "tag": "v327",
+ "versionCode": 22326,
+ "versionName": "4.106",
+ "tag": "v328",
  "size": 119869946,
- "sha256": "19bd1cf81fcded29191964f334f7bc31d99307f612a38d23274a6535f926b1f5",
- "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v327/zad-almuslim.apk",
- "published": "2026-12-26T04:17:00+02:00",
+ "sha256": "c4b17d9ac7706e7a9207d9a6050454ef0971dd2febac2d06b7eb7ffa32d0d815",
+ "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v328/zad-almuslim.apk",
+ "published": "2026-12-26T04:24:00+02:00",
  "notes": [
+  {
+   "v": "4.106",
+   "t": "الكعبة بقت ثابتة فوق في حد الدايرة، والسهم هو اللي بيلف لوحده لحد ما ييجي عليها."
+  },
   {
    "v": "4.105",
    "t": "زرار التحديث بقى زي تطبيق المكتبة: شريط تحت بينزّل ويثبت من جوه التطبيق من غير ما يفتح جيت هب."
