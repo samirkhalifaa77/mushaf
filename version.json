@@ -1,12 +1,16 @@
 {
- "versionCode": 22326,
- "versionName": "4.106",
- "tag": "v328",
- "size": 119869946,
- "sha256": "c4b17d9ac7706e7a9207d9a6050454ef0971dd2febac2d06b7eb7ffa32d0d815",
- "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v328/zad-almuslim.apk",
- "published": "2026-12-26T04:24:00+02:00",
+ "versionCode": 22327,
+ "versionName": "4.107",
+ "tag": "v329",
+ "size": 119874042,
+ "sha256": "8a1fcaa6dd12db18c16add7bdd2b0f7d8f31ad5507500e170ea36f8f5eefc119",
+ "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v329/zad-almuslim.apk",
+ "published": "2026-12-26T06:48:00+02:00",
  "notes": [
+  {
+   "v": "4.107",
+   "t": "إصلاح تنزيل التحديث: بيفحص المساحة قبل ما يبدأ، وبيكمّل لوحده لو النت قطع (٣ محاولات)، وبيقفل الاتصال العالق بعد ٤٥ ثانية، وبيقول سبب التوقف بالعربي."
+  },
   {
    "v": "4.106",
    "t": "الكعبة بقت ثابتة فوق في حد الدايرة، والسهم هو اللي بيلف لوحده لحد ما ييجي عليها."
