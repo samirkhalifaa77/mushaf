@@ -1,12 +1,16 @@
 {
- "versionCode": 22328,
- "versionName": "4.108",
- "tag": "v330",
+ "versionCode": 22329,
+ "versionName": "4.109",
+ "tag": "v331",
  "size": 119874042,
- "sha256": "2a367b88b2259d4d657316cdb5d7bf8041fb0d3bff9587bdc52c90fe7e58a87d",
- "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v330/zad-almuslim.apk",
- "published": "2026-12-26T06:52:00+02:00",
+ "sha256": "134fa4f01e7cabaffd30b52a35e955ae73fbfc4fbad9906e271d4f5fc286ddba",
+ "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v331/zad-almuslim.apk",
+ "published": "2026-12-27T05:23:00+02:00",
  "notes": [
+  {
+   "v": "4.109",
+   "t": "الأذان بقى منبه ساعة عشان النظام ما يأجلهوش، ومنبهات الصلاة بترجع لوحدها بعد أي ريستارت أو تحديث، ولو الأذان فات في أول ٢٠ دقيقة التطبيق يلحقه وينبّه."
+  },
   {
    "v": "4.108",
    "t": "بعد التثبيت الشريط بيختفي خلاص (حالة التحديث بتتصفّر وملف التحديث بيتمسح)، والتنزيل بقى يكمّل من مكانه بدل ما يبدأ من الصفر."
