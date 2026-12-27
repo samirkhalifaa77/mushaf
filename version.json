@@ -1,12 +1,16 @@
 {
- "versionCode": 22329,
- "versionName": "4.109",
- "tag": "v331",
+ "versionCode": 22330,
+ "versionName": "4.110",
+ "tag": "v332",
  "size": 119874042,
- "sha256": "134fa4f01e7cabaffd30b52a35e955ae73fbfc4fbad9906e271d4f5fc286ddba",
- "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v331/zad-almuslim.apk",
- "published": "2026-12-27T05:23:00+02:00",
+ "sha256": "8094f08718a907c0521d1357298b03943f28036f1275ef2d20184409a6e1c117",
+ "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v332/zad-almuslim.apk",
+ "published": "2026-12-27T05:26:00+02:00",
  "notes": [
+  {
+   "v": "4.110",
+   "t": "الإشعار الدائم بيرجع لوحده على شاشة القفل بعد أي ريستارت أو تحديث بدون ما تفتح التطبيق، ومنبهات الصلاة بتتسجل من جديد، والأذان منبه ساعة."
+  },
   {
    "v": "4.109",
    "t": "الأذان بقى منبه ساعة عشان النظام ما يأجلهوش، ومنبهات الصلاة بترجع لوحدها بعد أي ريستارت أو تحديث، ولو الأذان فات في أول ٢٠ دقيقة التطبيق يلحقه وينبّه."
