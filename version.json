@@ -1,15 +1,15 @@
 {
- "versionCode": 22331,
- "versionName": "4.111",
- "tag": "v333",
+ "versionCode": 22332,
+ "versionName": "4.112",
+ "tag": "v334",
  "size": 119862293,
- "sha256": "67f1fa92391eb7343d0ab7fd0c720f9660fa4230d2e81c0759fd0131738f8487",
- "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v333/zad-almuslim.apk",
- "published": "2026-12-28T05:14:00+02:00",
+ "sha256": "63c7857d16207b77ccd84e831a53352fa4155b7216962d7f79658fa747712966",
+ "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v334/zad-almuslim.apk",
+ "published": "2026-12-28T05:22:00+02:00",
  "notes": [
   {
-   "v": "4.111",
-   "t": "حزمة إصلاحات وإضافات: إشعار الصلاة والأذكار والأذان والتحديث والمصحف والختمة ورمضان والكتب التسعة، مع إصلاحات نصية."
+   "v": "4.112",
+   "t": "استكمال إصلاحات 4.111: صوت الأذان، إشعار الصلاة، فتح الأذكار من الإشعار، تكبير المصحف، إيقاف الراديو من الإشعار، عدّ الختمة، ورقة القراء."
   },
   {
    "v": "4.109",
