@@ -1,8 +1,8 @@
 {
-  "devices": 100,
-  "active24h": 15,
-  "active7d": 100,
-  "active30d": 100,
+  "devices": 101,
+  "active24h": 16,
+  "active7d": 101,
+  "active30d": 101,
   "avgOpens": 1.45,
-  "updated": "2026-12-29T09:40:52+02:00"
+  "updated": "2026-12-29T12:26:38+02:00"
 }
