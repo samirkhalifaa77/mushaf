@@ -1,12 +1,13 @@
 {
-  "versionCode": 22337,
-  "versionName": "4.117",
-  "tag": "v339",
-  "size": 119972935,
-  "sha256": "c36e19efb0463f8d362d007bbd3d68aeb26bc923800ef3376329735c864e14ed",
-  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v339/zad-almuslim.apk",
-  "published": "2026-12-29T07:56:00+02:00",
+  "versionCode": 22338,
+  "versionName": "4.118",
+  "tag": "v340",
+  "size": 119977031,
+  "sha256": "a9a2fef47169cd2cf49bbb775f087b3a6522a67bb18bcb33a59c39ddfa16a694",
+  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v340/zad-almuslim.apk",
+  "published": "2026-12-29T09:33:30+02:00",
   "notes": [
+    "إصلاح التحديث: التطبيق بينزّل آخر إصدار من الرابط الدايم مرة واحدة، وبيتحقق من التوقيع ورقم الإصدار بدل الحجم، والشريط ما يظهرش غير بعد فحص الجلسة، ولو المثبت أحدث من المنشور مفيش رسالة خالص.",
     "خانة «الصلاة على النبي ﷺ»: صوت مدمج (بدون إنترنت) أو صوت من الموبايل أو بدون صوت، للتذكير بالصلاة على النبي.",
     {
       "v": "4.112",
