@@ -1,13 +1,13 @@
 {
-  "versionCode": 22336,
-  "versionName": "4.116",
-  "tag": "v338",
+  "versionCode": 22337,
+  "versionName": "4.117",
+  "tag": "v339",
   "size": 119911421,
-  "sha256": "416e04abfac8f5bee667d757ad58f831ffcefda66d74af2e55319c5b278147f2",
-  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v338/zad-almuslim.apk",
-  "published": "2026-12-29T07:39:00+02:00",
+  "sha256": "c36e19efb0463f8d362d007bbd3d68aeb26bc923800ef3376329735c864e14ed",
+  "apk": "https://github.com/samirkhalifaa77/mushaf/releases/download/v339/zad-almuslim.apk",
+  "published": "2026-12-29T07:56:00+02:00",
   "notes": [
-    "شاشة «أرقام التطبيق» بتقرا الأرقام من stats.json على Pages.",
+    "خانة «الصلاة على النبي ﷺ»: صوت مدمج (بدون إنترنت) أو صوت من الموبايل أو بدون صوت، للتذكير بالصلاة على النبي.",
     {
       "v": "4.112",
       "t": "استكمال إصلاحات 4.111: صوت الأذان، إشعار الصلاة، فتح الأذكار من الإشعار، تكبير المصحف، إيقاف الراديو من الإشعار، عدّ الختمة، ورقة القراء."
