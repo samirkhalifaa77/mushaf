@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#0d5c3e" />
+<title>زاد المسلم — تحميل التطبيق</title>
+<link rel="icon" type="image/png" href="icon.png" />
+<style>
+  :root{
+    --primary:#0d5c3e; --primary-dark:#083d29; --primary-light:#e3f2ec;
+    --accent:#c59b27; --bg:#f6f3eb; --surface:#ffffff; --border:#dfd7c4;
+    --text:#1b221e; --muted:#5b6660;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--text); min-height:100vh;
+    font-family:'Cairo','Segoe UI',Tahoma,sans-serif;
+    display:flex; align-items:center; justify-content:center; padding:24px 18px;
+  }
+  .card{
+    background:var(--surface); border:1px solid var(--border); border-radius:20px;
+    box-shadow:0 6px 24px rgba(13,92,62,.10); padding:28px 22px 22px;
+    width:100%; max-width:420px; text-align:center;
+  }
+  .icon{
+    width:96px; height:96px; border-radius:22px; display:block; margin:0 auto 16px;
+    box-shadow:0 6px 18px rgba(13,92,62,.20);
+  }
+  h1{margin:0 0 10px; font-size:26px; font-weight:800; color:var(--primary)}
+  .tag{margin:0 0 22px; font-size:14.5px; line-height:2; color:var(--muted)}
+  .btn{
+    display:block; width:100%; padding:16px 18px; border:0; border-radius:14px;
+    background:var(--primary); color:#fff; font-family:inherit; font-size:17px;
+    font-weight:800; text-decoration:none; cursor:pointer;
+    box-shadow:0 4px 14px rgba(13,92,62,.28);
+  }
+  .btn:active{background:var(--primary-dark)}
+  .ver{margin:16px 0 0; font-size:12.5px; color:var(--muted)}
+  .note{margin:10px 0 0; font-size:11.5px; color:var(--muted); line-height:1.9}
+  .bar{height:4px; width:64px; margin:0 auto 18px; border-radius:4px; background:var(--accent); opacity:.85}
+  @media (max-width:360px){ h1{font-size:23px} .icon{width:82px;height:82px} }
+</style>
+</head>
+<body>
+  <main class="card">
+    <img class="icon" src="icon.png" alt="زاد المسلم" width="96" height="96" />
+    <h1>زاد المسلم</h1>
+    <p class="tag">مصحف وأذكار ومواقيت صلاة<br />يعمل بدون إنترنت — خالص لوجه الله</p>
+    <div class="bar"></div>
+    <a class="btn" href="https://github.com/samirkhalifaa77/mushaf/releases/latest/download/zad-almuslim.apk">حمّل التطبيق</a>
+    <p class="ver" id="ver">آخر إصدار: 4.113</p>
+    <p class="note">أندرويد فقط · التحميل مباشر من مستودع التطبيق</p>
+  </main>
+<script>
+  (function(){
+    fetch('version.json?cb=' + Date.now(), {cache:'no-store'})
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(j){
+        if (j && j.versionName) {
+          var el = document.getElementById('ver');
+          if (el) el.textContent = 'آخر إصدار: ' + j.versionName;
+        }
+      })
+      .catch(function(){});
+  })();
+</script>
+</body>
+</html>
